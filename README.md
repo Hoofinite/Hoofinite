@@ -1,13 +1,9 @@
 <h1 align="center">Hi 👋, I'm Marcin</h1>
 <h3 align="center">A passionate DevOps from Poland</h3>
 
-- 🔭 I’m currently working on [Django contenerized](https://github.com/Hoofinite/django_contenerized)
-
 - 🌱 I’m currently learning **Kubernetes management and provisioning infrastructure as a code with Terraform and Ansible as well as AWS (EKS, ECR, EC2, IAM)**
 
-- 💬 Ask me about **Docker, GNU/Linux (Debian, Manjaro, Alpine), Python**
-
-- 📫 Need contact? **marcinek221292@gmail.com**
+- 📫 Need contact? **marcinrudzki11@gmail.com**
 
 - 📄 Know about my experiences [shorturl.at/ADSW5](https://drive.google.com/file/d/1zT1tu7tgjH_JbFm_JbcmP3ZkY1wfFspI/view?usp=sharing)
 
@@ -37,7 +33,6 @@
 
 <h2> Clouds: </h2>
 <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>   
-<a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a>
 
 <h2> Frameworks: </h2>
  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a>
@@ -45,7 +40,6 @@
 <h2> Virtualization: </h2>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
   <a href="https://www.virtualbox.org/"> <img src="https://www.vectorlogo.zone/logos/virtualbox/virtualbox-icon.svg" alt="virtualbox" width="40" height="40"></a>
-  <a href="https://www.vmware.com/products/workstation-pro.html"> <img src="https://icons.iconarchive.com/icons/dakirby309/simply-styled/256/VMware-icon.png" alt="vmware workstation" width="40" height="40"></a>
 
 <h2> Orchestration (Still learning): </h2>
 <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a>
@@ -55,19 +49,16 @@
 
 <h2> Operating systems: </h2>
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> &#10132;
-    <a href="https://www.debian.org/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/344/debian.png" alt="debian" width="40" height="40"></a>
-    <a href="https://www.alpinelinux.org/" target="_blank" rel="noreferrer"><img src="https://cdn.icon-icons.com/icons2/2148/PNG/512/alpine_linux_icon_132602.png" alt="alpine linux" width="40" height="40"></a>
-    <a href="https://manjaro.org/"><img src="https://icons.iconarchive.com/icons/papirus-team/papirus-apps/256/manjaro-welcome-icon.png" alt="manjaro linux" width="40" height="40">
-    
-
-<a href="https://www.microsoft.com/pl-pl/windows/compare-windows-10-home-vs-pro" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" alt="windows 10" width="40" height="40" /></a>
-<a href="https://www.apple.com/pl/macos/monterey/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apple/apple-ar21.svg" alt="Mac OS X" width="80" height="40"></a>
+  <a href="https://www.debian.org/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/344/debian.png" alt="debian" width="40" height="40"></a>
+  <a href="https://www.alpinelinux.org/" target="_blank" rel="noreferrer"><img src="https://cdn.icon-icons.com/icons2/2148/PNG/512/alpine_linux_icon_132602.png" alt="alpine linux" width="40" height="40"></a>
+  <a href="https://www.microsoft.com/pl-pl/windows/compare-windows-10-home-vs-pro" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="40" height="40" /></a>
+  <a href="https://www.apple.com/pl/macos/monterey/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apple/apple-ar21.svg" alt="Mac OS X" width="80" height="40"></a>
 
   
 <h2> Web servers: </h2>
-<a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> 
-<a href="https://httpd.apache.org/" target="_blank" rel="noreferrer"> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original-wordmark.svg" alt="apache" width="40" height="40"/> </a>
+  <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> 
+  <a href="https://httpd.apache.org/" target="_blank" rel="noreferrer"> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original-wordmark.svg" alt="apache" width="40" height="40"/> </a>
            
 
 </p>
